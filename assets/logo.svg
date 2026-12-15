@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#3a2510"/>
+  <rect x="14" y="14" width="212" height="212" rx="20" fill="#f3ead8"/>
+  <!-- cilindro do prelo -->
+  <rect x="34" y="34" width="146" height="40" rx="20" fill="#3c3f45"/>
+  <rect x="34" y="42" width="146" height="9" rx="4" fill="#6a7078"/>
+  <g stroke="#22252b" stroke-width="4">
+    <line x1="62" y1="36" x2="62" y2="72"/><line x1="92" y1="36" x2="92" y2="72"/>
+    <line x1="122" y1="36" x2="122" y2="72"/><line x1="152" y1="36" x2="152" y2="72"/>
+  </g>
+  <!-- manivela -->
+  <circle cx="198" cy="54" r="17" fill="none" stroke="#22252b" stroke-width="7"/>
+  <rect x="206" y="24" width="11" height="24" rx="5" fill="#8a5a30" transform="rotate(24 211 36)"/>
+  <!-- folha saindo do prelo -->
+  <path d="M52 78 L162 78 L162 138 L52 138 Z" fill="#fbf6e8" stroke="#c9b586" stroke-width="2"/>
+  <text x="107" y="100" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#2b2118">O PRELO</text>
+  <g stroke="#8a764f" stroke-width="3" stroke-linecap="round">
+    <line x1="64" y1="112" x2="150" y2="112"/><line x1="64" y1="124" x2="138" y2="124"/>
+  </g>
+  <!-- bancas -->
+  <g>
+    <path d="M30 168 L78 168 L72 152 L36 152 Z" fill="#8c3b1f"/>
+    <path d="M42 152 L48 168 M58 152 L60 168" stroke="#f3ead8" stroke-width="5"/>
+    <rect x="36" y="168" width="36" height="38" fill="#efe4cb" stroke="#2c1c0c" stroke-width="2.5"/>
+    <path d="M92 168 L140 168 L134 152 L98 152 Z" fill="#1f5c6e"/>
+    <path d="M104 152 L110 168 M120 152 L122 168" stroke="#f3ead8" stroke-width="5"/>
+    <rect x="98" y="168" width="36" height="38" fill="#efe4cb" stroke="#2c1c0c" stroke-width="2.5"/>
+    <path d="M154 168 L202 168 L196 152 L160 152 Z" fill="#4a6b2a"/>
+    <path d="M166 152 L172 168 M182 152 L184 168" stroke="#f3ead8" stroke-width="5"/>
+    <rect x="160" y="168" width="36" height="38" fill="#efe4cb" stroke="#2c1c0c" stroke-width="2.5"/>
+    <g stroke="#8a764f" stroke-width="3" stroke-linecap="round">
+      <line x1="42" y1="182" x2="66" y2="182"/><line x1="42" y1="194" x2="60" y2="194"/>
+      <line x1="104" y1="182" x2="128" y2="182"/><line x1="104" y1="194" x2="122" y2="194"/>
+      <line x1="166" y1="182" x2="190" y2="182"/><line x1="166" y1="194" x2="184" y2="194"/>
+    </g>
+  </g>
+</svg>
